@@ -8,6 +8,21 @@
 
 .reviews{background:#fffdf8;padding:64px 0 76px}.review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.review-card{background:#fff;border:1px solid #e9e1d3;border-radius:14px;padding:26px;box-shadow:0 8px 24px #21180d0b;display:flex;flex-direction:column}.review-stars{color:#16833d;letter-spacing:4px;font-size:21px;line-height:1;margin-bottom:18px}.review-card h3{font:700 21px/1.25 Arial,sans-serif;margin:0 0 10px;color:#173b27}.review-meta{color:#81796d;font-size:13px;margin:0 0 16px}.review-card blockquote{margin:0;color:#514e47;font-size:15px;line-height:1.75}.review-author{margin-top:auto;padding-top:20px;color:#173b27;font-weight:bold}.review-invite{margin:30px auto 0;text-align:center;color:var(--muted);max-width:650px}
 @media(max-width:700px){.review-grid{grid-template-columns:1fr}.reviews{padding:44px 0 54px}.review-card{padding:22px}.hero{min-height:660px;background-position:56% center}.hero-content{padding-top:190px}.hero p{font-size:17px}.section{padding:40px 0 52px}.tour-grid{grid-template-columns:1fr;gap:14px}.tour,.tour:first-child{grid-row:auto;min-height:360px}.tour:first-child{min-height:430px}.tour-copy{left:20px;right:20px;bottom:20px}.tour p{font-size:14px}.about,.contact{padding:42px 0}}
+
+.review-submit{margin:44px auto 0;max-width:760px;background:#f8f4e9;border:1px solid #e9e1d3;border-radius:16px;padding:30px}
+.review-submit h3{font:400 30px Georgia,serif;text-align:center;margin:0 0 8px}
+.review-submit .form-intro{text-align:center;color:var(--muted);margin:0 0 24px}
+.review-form{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.review-form label{display:grid;gap:6px;font-weight:bold;font-size:14px;color:#3d392f}
+.review-form input,.review-form select,.review-form textarea{width:100%;font:16px Arial,sans-serif;padding:13px;border:1px solid #d8cfbf;border-radius:8px;background:#fff;color:var(--ink)}
+.review-form textarea{min-height:130px;resize:vertical}
+.review-form .full{grid-column:1/-1}
+.review-form button{border:0;cursor:pointer;font:700 16px Arial,sans-serif;padding:15px 20px;border-radius:8px;background:#20a85a;color:#fff}
+.tripadvisor-cta{margin:18px auto 0;text-align:center}
+.tripadvisor-cta a,.tripadvisor-cta span{display:inline-block;padding:13px 20px;border-radius:8px;border:1px solid #cfc5b3;font-weight:bold;color:#716b60;background:#fff}
+.tripadvisor-note{font-size:13px;color:var(--muted);margin:10px 0 0}
+@media(max-width:700px){.review-form{grid-template-columns:1fr}.review-form .full{grid-column:auto}.review-submit{padding:22px 17px}.review-submit h3{font-size:26px}}
+
 </style></head><body>
 <section class="hero" id="home"><header class="site-header"><div class="wrap nav"><a class="brand" href="#home"><span class="sun">☀</span><span>MOROCCO<br>DESERT EXPERIENCE<small>DISCOVER • EXPLORE • EXPERIENCE</small></span></a><button class="menu-button" id="menuButton" aria-label="Open menu" aria-expanded="false">☰</button><nav class="menu-panel" id="menuPanel"><a href="#tours">Our journeys</a><a href="#reviews">Guest reviews</a><a href="#about">About us</a><a href="#contact">Contact</a></nav></div></header>
 <div class="wrap hero-content"><div class="eyebrow">Authentic journeys • Morocco</div><h1>The Sahara is calling.</h1><p>Leave the busy streets behind and follow the changing colours of southern Morocco — from mountain passes and ancient kasbahs to palm-filled valleys and the wide-open desert.</p><a class="btn" href="#tours">Explore our journeys&nbsp; ›</a></div></section>
@@ -22,9 +37,39 @@
 <article class="review-card"><div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div><h3>3 perfect days in Morocco</h3><p class="review-meta">Nicolas R. · Strasbourg, France · April 2026</p><blockquote>“The trip went perfectly well with Mohamed our driver who managed from A to Z. Very considerate, he met all our expectations with sympathy in addition to being a very good driver!”</blockquote><div class="review-author">Nicolas R.</div></article>
 <article class="review-card"><div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div><h3>Driver to recommend from Marrakech to the desert of Merzouga via Ouarzazate</h3><p class="review-meta">Lucie M. · April 2026</p><blockquote>“Mohamed is a very good driver, reliable and concerned with the comfort of all. He's adorable with kids, like with parents.”</blockquote><div class="review-author">Lucie M.</div></article>
 <article class="review-card"><div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div><h3>Experience Merzouga</h3><p class="review-meta">Olivier P. · April 2026 · Couples</p><blockquote>“A huge thank you to Mohamed for guiding us during this excursion, he was very caring for us with stops to immortalize our experience with beautiful photos. His kindness, availability and explanations make him a perfect guide. Magic is when the soul acts, well thank you Mohamed for those moments spent together... The desert is incredible, and even more, accompanied by a guide like Mohamed...”</blockquote><div class="review-author">Olivier P.</div></article>
-</div><p class="review-invite">Have you travelled with us? <a href="https://wa.me/212662013418?text=Hello%2C%20I%20would%20like%20to%20share%20my%20experience%20with%20Morocco%20Desert%20Experience." target="_blank" rel="noopener">Share your experience on WhatsApp</a>.</p>
+</div>
+<div class="review-submit" id="share-review">
+<h3>Share Your Experience</h3>
+<p class="form-intro">Have you travelled with Morocco Desert Experience? Tell us about your journey.</p>
+<form class="review-form" id="guestReviewForm">
+<label>Your name<input name="guestName" type="text" autocomplete="name" required placeholder="Your name"></label>
+<label>Country<input name="country" type="text" autocomplete="country-name" required placeholder="Your country"></label>
+<label>Which journey did you take?
+<select name="journey" required><option value="">Choose your journey</option><option>Marrakech to Merzouga</option><option>Marrakech to Zagora</option><option>Ouarzazate & Aït Ben Haddou</option><option>Other private journey</option></select></label>
+<label>Your rating
+<select name="rating" required><option value="">Choose a rating</option><option value="5 stars">★★★★★ – Excellent</option><option value="4 stars">★★★★ – Very good</option><option value="3 stars">★★★ – Good</option><option value="2 stars">★★ – Fair</option><option value="1 star">★ – Needs improvement</option></select></label>
+<label class="full">Your review<textarea name="review" required minlength="10" placeholder="Tell us what you enjoyed about your trip..."></textarea></label>
+<button class="full" type="submit">Send your review via WhatsApp</button>
+</form>
+<div class="tripadvisor-cta"><span aria-disabled="true">Tripadvisor – Write a review (link coming soon)</span><p class="tripadvisor-note">Our direct Tripadvisor review link will be activated as soon as our official business listing is ready.</p></div>
+</div>
 </div></section>
 <section class="about" id="about"><div class="wrap"><div class="eyebrow" style="color:#98713a">A local approach</div><h2>Discover Morocco with local care.</h2><p>Morocco Desert Experience is based around journeys from Marrakech into the south of Morocco. We help you shape a private trip around your dates, group and interests, and explain the route and arrangements clearly before you confirm.</p></div></section>
 <section class="contact" id="contact"><div class="wrap"><div class="eyebrow" style="color:#98713a">Let's plan your journey</div><h2>Your Morocco story starts here.</h2><p>Tell us when you would like to travel, how many people are coming and which journey interests you. We will prepare a personalised proposal.</p><p>Email: <a href="mailto:mohamedrahatravel@gmail.com">mohamedrahatravel@gmail.com</a><br>WhatsApp: <a href="https://wa.me/212662013418">+212 6 62 01 34 18</a></p></div></section>
 <footer><div class="wrap">© 2027 Morocco Desert Experience • Marrakech • Merzouga • Zagora • Ouarzazate • Morocco</div></footer><a class="whatsapp" href="https://wa.me/212662013418?text=Hello%2C%20I%20would%20like%20to%20plan%20a%20Morocco%20journey.">WhatsApp</a>
-<script>const b=document.getElementById('menuButton'),m=document.getElementById('menuPanel');b.addEventListener('click',()=>{const o=m.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false')});m.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{m.classList.remove('open');b.setAttribute('aria-expanded','false')}));</script></body></html>
+<script>const b=document.getElementById('menuButton'),m=document.getElementById('menuPanel');b.addEventListener('click',()=>{const o=m.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false')});m.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{m.classList.remove('open');b.setAttribute('aria-expanded','false')}));
+const reviewForm=document.getElementById('guestReviewForm');
+reviewForm.addEventListener('submit',function(event){
+ event.preventDefault();
+ const data=new FormData(reviewForm);
+ const message=[
+  'Hello Morocco Desert Experience, I would like to share my review.',
+  'Name: '+data.get('guestName'),
+  'Country: '+data.get('country'),
+  'Journey: '+data.get('journey'),
+  'Rating: '+data.get('rating'),
+  'Review: '+data.get('review')
+ ].join('\n');
+ window.open('https://wa.me/212662013418?text='+encodeURIComponent(message),'_blank','noopener');
+});
+</script></body></html>
