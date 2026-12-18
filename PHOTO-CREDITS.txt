@@ -1,0 +1,8 @@
+PHOTO CREDITS AND LICENSES
+
+Essaouira cover: “Essaouira port, Morocco.jpg” by Goldfinchshuffle, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Essaouira_port,_Morocco.jpg
+Ourika cover: “Cascad orika.jpg” by Soufaine kabkab, CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Cascad_orika.jpg
+Ouzoud cover: “Cascade d'Ouzoud.jpg” by Houssain tork, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Cascade_d%27Ouzoud.jpg
+Merzouga cover: “Dunes of Morocco-Sahara.jpg” by Yair Haklai, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Dunes_of_Morocco-Sahara.jpg
+
+The image URLs in the HTML load directly from Wikimedia Commons. Keep internet access available for these images. Attribution links are included in this file; the Ourika file page should be checked for its exact attribution before publication.
