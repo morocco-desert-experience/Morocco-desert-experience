@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 220" role="img" aria-labelledby="title desc">
+<title id="title">Morocco Desert Experience</title><desc id="desc">Golden desert dunes, camel and palm tree emblem above the company name.</desc>
+<g fill="none" stroke="#f2c15b" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M90 105 Q185 10 310 30 Q435 10 530 105"/>
+ <path d="M70 122 Q180 55 292 112 Q400 52 550 122"/>
+ <path d="M65 130 Q180 95 300 132 Q420 92 555 130"/>
+</g>
+<g fill="#f2c15b">
+ <path d="M474 91l8-46 8 46h-16zm-12-43q-25-23-35-9 23 0 35 9zm20-5q7-31 28-29-17 14-28 29zm3 5q26-25 44-11-25 2-44 11zm-10-4q-3-29-23-34 14 18 23 34z"/>
+ <path d="M211 111c10-13 23-15 34-9l13 0 9-10 8 1-5 11 10 5-3 8h-18l-8-6-12 1-7 8h-8l3-10-16 1z"/>
+</g>
+<text x="310" y="174" text-anchor="middle" fill="#fff8e9" font-family="Georgia,serif" font-size="43" font-weight="bold" letter-spacing="1">Morocco Desert</text>
+<text x="310" y="211" text-anchor="middle" fill="#f2c15b" font-family="Georgia,serif" font-size="33" font-style="italic" letter-spacing="5">Experience</text>
+</svg>
